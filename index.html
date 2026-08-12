@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candy Bounce</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="game-canvas" width="800" height="450"></canvas>
+    <div id="hud" class="hidden">
+      <div id="hud-lives"></div>
+      <div id="hud-score">Score: 0</div>
+      <div id="hud-powerup" class="hidden"></div>
+    </div>
+    <div id="overlay-start" class="overlay">
+      <h1>Candy Bounce</h1>
+      <p class="subtitle">A sweet little platform adventure</p>
+      <p class="hint">Press <kbd>Space</kbd> or click to start</p>
+      <div class="controls-legend">
+        <span><kbd>←</kbd><kbd>→</kbd> or <kbd>A</kbd><kbd>D</kbd> — Move</span>
+        <span><kbd>Space</kbd> <kbd>↑</kbd> <kbd>W</kbd> — Jump</span>
+      </div>
+    </div>
+    <div id="overlay-win" class="overlay hidden">
+      <h1>Sweet Victory!</h1>
+      <p class="subtitle">You reached the candy portal!</p>
+      <p id="win-score"></p>
+      <button id="btn-restart-win" class="btn-restart">Play Again</button>
+    </div>
+    <div id="overlay-lose" class="overlay hidden">
+      <h1>Oh no!</h1>
+      <p class="subtitle">You ran out of lives</p>
+      <p id="lose-score"></p>
+      <button id="btn-restart-lose" class="btn-restart">Try Again</button>
+    </div>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
