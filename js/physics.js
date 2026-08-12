@@ -1,5 +1,5 @@
-export const GRAVITY = 1800;
-export const MAX_FALL = 900;
+export const GRAVITY = 1350;
+export const MAX_FALL = 700;
 
 export function aabbOverlap(a, b) {
   return (

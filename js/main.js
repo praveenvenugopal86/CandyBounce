@@ -17,15 +17,15 @@ import { drawWorld } from './render.js';
 const CANVAS_W = 800;
 const CANVAS_H = 450;
 
-const MOVE_ACCEL = 2400;
-const MAX_SPEED = 220;
-const SUGAR_MAX_SPEED = 380;
-const FRICTION = 1800;
-const JUMP_FORCE = -520;
-const COYOTE_TIME = 0.1;
-const JUMP_BUFFER = 0.1;
+const MOVE_ACCEL = 1200;
+const MAX_SPEED = 140;
+const SUGAR_MAX_SPEED = 220;
+const FRICTION = 1400;
+const JUMP_FORCE = -560;
+const COYOTE_TIME = 0.18;
+const JUMP_BUFFER = 0.15;
 const SUGAR_RUSH_DURATION = 5;
-const INVULN_DURATION = 1.5;
+const INVULN_DURATION = 2;
 
 const STATES = {
   START: 'start',
@@ -187,9 +187,9 @@ class Game {
       player.jumpBuffer = 0;
     }
 
-    // Variable jump height (release early = shorter jump)
-    if (!isDown('jump') && player.vy < -120) {
-      player.vy = -120;
+    // Variable jump height (release early = shorter jump, still forgiving)
+    if (!isDown('jump') && player.vy < -240) {
+      player.vy = -240;
     }
 
     applyGravity(player, dt);

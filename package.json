@@ -1,0 +1,9 @@
+{
+  "name": "candy-bounce",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Candy Bounce browser platformer",
+  "scripts": {
+    "start": "npx --yes serve -l tcp://0.0.0.0:3000 --no-port-switching ."
+  }
+}
